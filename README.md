@@ -33,3 +33,4 @@ Desktop 1440px (hero side-by-side, 3-column grid), Tablet 768px (stacked hero, 2
 
 ## Accessibility
 Skip link, landmarks (`header`, `nav`, `main`, `section`, `footer`), one `h1`, `<label for>` on all inputs, visible `:focus-visible` outlines, hover states, `aria-expanded` menu, `aria-live` form status, descriptive `alt` on the hero image (decorative icons use `alt=""`), AA colour contrast.
+"# figma-frontend" 
