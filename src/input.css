@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Figma variables -> CSS custom properties (Colors collection) */
+:root {
+  --color-brand-primary: #b45309;
+  --color-brand-primary-dark: #78350f;
+  --color-brand-tint: #f5e6d3;
+  --color-bg-page: #fffbf5;
+  --color-bg-card: #ffffff;
+  --color-bg-dark: #1c1410;
+  --color-text-primary: #1c1410;
+  --color-text-muted: #57534e;
+  --color-text-on-brand: #ffffff;
+  --color-border-subtle: #e7e5e4;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-page text-ink font-sans antialiased; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  :where(a, button, input, textarea):focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-brand-primary;
+  }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-md px-8 py-4 text-base font-semibold transition-colors duration-150 cursor-pointer; }
+  .btn-primary { @apply btn bg-brand-primary text-white hover:bg-brand-dark active:bg-brand-dark; }
+  .btn-secondary { @apply btn border-2 border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white; }
+  .nav-link { @apply rounded-md px-2 py-1 font-medium text-ink transition-colors hover:text-brand-primary hover:underline underline-offset-4; }
+  .feature-card { @apply flex flex-col gap-4 rounded-lg border border-line bg-card p-8 transition duration-150 hover:-translate-y-1 hover:shadow-lg; }
+  .field-label { @apply text-sm font-semibold text-ink; }
+  .field-input { @apply w-full rounded-md border border-line bg-card p-4 text-base text-ink placeholder:text-ink-muted transition-colors hover:border-brand-primary focus:border-brand-primary; }
+}
