@@ -3,7 +3,7 @@
 A responsive landing page generated from a Figma design using the **Figma MCP Server**, then refactored by hand for semantics, responsiveness and accessibility.
 
 - **Figma file:** https://www.figma.com/design/vtGXwrF7kJPXfU80P5oYTH
-- **Live site:** _add your deployed URL here_
+- **Live site:** https://huzaifaaa17.github.io/figma-frontend/
 
 ## Pipeline
 1. **Prepare Figma file**: Auto Layout on every container (Fill / Hug resizing), semantic layer names (`Navbar`, `HeroSection`, `FeatureCard`, `PrimaryButton`...), Variables for colors, spacing and radius, SVG icons as vector nodes.
